@@ -1,0 +1,4 @@
+module AudioHandlerPackageTests {
+    header "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.build/AudioHandlerPackageTests-Swift.h"
+    requires objc
+}

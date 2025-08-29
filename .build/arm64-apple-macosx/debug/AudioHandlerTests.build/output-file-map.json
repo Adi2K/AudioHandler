@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/master.swiftdeps"
+  },
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Tests/AudioHandlerTests/AudioHandlerTests.swift": {
+    "dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/AudioHandlerTests.d",
+    "object": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/AudioHandlerTests.swift.o",
+    "swiftmodule": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/AudioHandlerTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/AudioHandlerTests.swiftdeps"
+  }
+}

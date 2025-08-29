@@ -1,0 +1,35 @@
+{
+  "": {
+    "swift-dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/master.swiftdeps"
+  },
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/APIHandler.swift": {
+    "dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/APIHandler.d",
+    "object": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/APIHandler.swift.o",
+    "swiftmodule": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/APIHandler~partial.swiftmodule",
+    "swift-dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/APIHandler.swiftdeps"
+  },
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/AudioRecorderManager.swift": {
+    "dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderManager.d",
+    "object": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderManager.swift.o",
+    "swiftmodule": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderManager.swiftdeps"
+  },
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/AudioRecorderView.swift": {
+    "dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderView.d",
+    "object": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderView.swift.o",
+    "swiftmodule": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderView~partial.swiftmodule",
+    "swift-dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderView.swiftdeps"
+  },
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/Models.swift": {
+    "dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/Models.d",
+    "object": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/Models.swift.o",
+    "swiftmodule": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/Models.swiftdeps"
+  },
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/TranscriptionManager.swift": {
+    "dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/TranscriptionManager.d",
+    "object": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/TranscriptionManager.swift.o",
+    "swiftmodule": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/TranscriptionManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/TranscriptionManager.swiftdeps"
+  }
+}

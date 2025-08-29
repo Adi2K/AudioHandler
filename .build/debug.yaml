@@ -1,0 +1,112 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "AudioHandler-arm64-apple-macosx15.0-debug.module": ["<AudioHandler-arm64-apple-macosx15.0-debug.module>"]
+  "AudioHandlerPackageTests-arm64-apple-macosx15.0-debug.module": ["<AudioHandlerPackageTests-arm64-apple-macosx15.0-debug.module>"]
+  "AudioHandlerPackageTests-arm64-apple-macosx15.0-debug.test": ["<AudioHandlerPackageTests-arm64-apple-macosx15.0-debug.test>"]
+  "AudioHandlerTests-arm64-apple-macosx15.0-debug.module": ["<AudioHandlerTests-arm64-apple-macosx15.0-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<AudioHandler-arm64-apple-macosx15.0-debug.module>"]
+  "test": ["<AudioHandler-arm64-apple-macosx15.0-debug.module>","<AudioHandlerPackageTests-arm64-apple-macosx15.0-debug.test>","<AudioHandlerTests-arm64-apple-macosx15.0-debug.module>"]
+default: "main"
+nodes:
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Tests/AudioHandlerTests/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+commands:
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/APIHandler.swift","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/AudioRecorderManager.swift","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/AudioRecorderView.swift","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/Models.swift","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/TranscriptionManager.swift"]
+    outputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/sources"]
+    description: "Write auxiliary file /Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/sources"
+
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.derived/runner.swift"]
+    outputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.build/sources"]
+    description: "Write auxiliary file /Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.build/sources"
+
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.derived/runner.swift":
+    tool: test-entry-point-tool
+    inputs: []
+    outputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.derived/runner.swift"]
+
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/APIHandler.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderManager.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderView.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/Models.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/TranscriptionManager.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.build/runner.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/AudioHandlerTests.swift.o"]
+    outputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.product/Objects.LinkFileList"
+
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Tests/AudioHandlerTests/AudioHandlerTests.swift"]
+    outputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/sources"]
+    description: "Write auxiliary file /Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/sources"
+
+  "/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"]
+    outputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+
+  "<AudioHandler-arm64-apple-macosx15.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/APIHandler.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderManager.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderView.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/Models.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/TranscriptionManager.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandler.swiftmodule"]
+    outputs: ["<AudioHandler-arm64-apple-macosx15.0-debug.module>"]
+
+  "<AudioHandlerPackageTests-arm64-apple-macosx15.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.build/runner.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandlerPackageTests.swiftmodule"]
+    outputs: ["<AudioHandlerPackageTests-arm64-apple-macosx15.0-debug.module>"]
+
+  "<AudioHandlerPackageTests-arm64-apple-macosx15.0-debug.test>":
+    tool: phony
+    inputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.xctest/Contents/MacOS/AudioHandlerPackageTests"]
+    outputs: ["<AudioHandlerPackageTests-arm64-apple-macosx15.0-debug.test>"]
+
+  "<AudioHandlerTests-arm64-apple-macosx15.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/AudioHandlerTests.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandlerTests.swiftmodule"]
+    outputs: ["<AudioHandlerTests-arm64-apple-macosx15.0-debug.module>"]
+
+  "C.AudioHandler-arm64-apple-macosx15.0-debug.module":
+    tool: shell
+    inputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/APIHandler.swift","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/AudioRecorderManager.swift","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/AudioRecorderView.swift","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/Models.swift","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/TranscriptionManager.swift","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/sources"]
+    outputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/APIHandler.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderManager.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderView.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/Models.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/TranscriptionManager.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandler.swiftmodule"]
+    description: "Compiling Swift Module 'AudioHandler' (5 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","AudioHandler","-emit-dependencies","-emit-module","-emit-module-path","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandler.swiftmodule","-output-file-map","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/output-file-map.json","-parse-as-library","-incremental","-c","@/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/sources","-I","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx10.13","-enable-batch-mode","-index-store-path","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j8","-DSWIFT_PACKAGE","-DDEBUG","-module-cache-path","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioHandler-Swift.h","-swift-version","5","-DSWIFT_PACKAGE","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","audiohandler"]
+
+  "C.AudioHandlerPackageTests-arm64-apple-macosx15.0-debug.module":
+    tool: shell
+    inputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.derived/runner.swift","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandlerTests.swiftmodule","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.build/sources"]
+    outputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.build/runner.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandlerPackageTests.swiftmodule"]
+    description: "Compiling Swift Module 'AudioHandlerPackageTests' (1 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","AudioHandlerPackageTests","-emit-dependencies","-emit-module","-emit-module-path","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandlerPackageTests.swiftmodule","-output-file-map","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.build/output-file-map.json","-parse-as-library","-incremental","-c","@/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.build/sources","-I","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx10.13","-enable-batch-mode","-index-store-path","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-Xfrontend","-enable-cross-import-overlays","-j8","-DSWIFT_PACKAGE","-DDEBUG","-module-cache-path","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.build/AudioHandlerPackageTests-Swift.h","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","audiohandler"]
+
+  "C.AudioHandlerPackageTests-arm64-apple-macosx15.0-debug.test":
+    tool: shell
+    inputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/APIHandler.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderManager.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/AudioRecorderView.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/Models.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandler.build/TranscriptionManager.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.build/runner.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/AudioHandlerTests.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.product/Objects.LinkFileList"]
+    outputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.xctest/Contents/MacOS/AudioHandlerPackageTests"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.xctest/Contents/MacOS/AudioHandlerPackageTests"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-L","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug","-o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.xctest/Contents/MacOS/AudioHandlerPackageTests","-module-name","AudioHandlerPackageTests","-Xlinker","-no_warn_duplicate_libraries","-Xlinker","-bundle","-Xlinker","-rpath","-Xlinker","@loader_path/../../../","@/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerPackageTests.product/Objects.LinkFileList","-target","arm64-apple-macosx14.0","-Xlinker","-add_ast_path","-Xlinker","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandler.swiftmodule","-Xlinker","-add_ast_path","-Xlinker","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandlerPackageTests.swiftmodule","-Xlinker","-add_ast_path","-Xlinker","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandlerTests.swiftmodule","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g"]
+
+  "C.AudioHandlerTests-arm64-apple-macosx15.0-debug.module":
+    tool: shell
+    inputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Tests/AudioHandlerTests/AudioHandlerTests.swift","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandler.swiftmodule","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/sources"]
+    outputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/AudioHandlerTests.swift.o","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandlerTests.swiftmodule"]
+    description: "Compiling Swift Module 'AudioHandlerTests' (1 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","AudioHandlerTests","-emit-dependencies","-emit-module","-emit-module-path","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules/AudioHandlerTests.swiftmodule","-output-file-map","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/output-file-map.json","-parse-as-library","-incremental","-c","@/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/AudioHandlerTests.build/sources","-I","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx14.0","-enable-batch-mode","-index-store-path","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-Xfrontend","-enable-cross-import-overlays","-j8","-DSWIFT_PACKAGE","-DDEBUG","-module-cache-path","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-swift-version","5","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.4.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","audiohandler"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Sources/AudioHandler/","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Tests/AudioHandlerTests/","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Package.swift","/Users/snehalranjan/Documents/audio-refactor/AudioHandler/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+
